@@ -104,26 +104,3 @@ jobs:
           name: metrics
           path: docs/evidence/*.json
           if-no-files-found: ignore
-
-      # ---------- (Optional) LaTeX build for thesis ----------
-      # Adjust 'thesis' and 'main.tex' to your actual path/file.
-      - name: Install LaTeX toolchain
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y \
-            texlive-latex-recommended \
-            texlive-latex-extra \
-            texlive-fonts-recommended \
-            latexmk
-
-      - name: Build thesis PDF
-        working-directory: thesis
-        run: |
-          latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
-
-      - name: Upload thesis PDF
-        uses: actions/upload-artifact@v4
-        with:
-          name: thesis-pdf
-          path: thesis/main.pdf
-          if-no-files-found: warn

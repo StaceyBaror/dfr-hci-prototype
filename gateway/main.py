@@ -33,6 +33,9 @@ from fastapi.responses import FileResponse, JSONResponse
 from fastapi.templating import Jinja2Templates
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
+# Use a non-GUI backend for Matplotlib so it can render PNGs on the server
+import matplotlib
+matplotlib.use("Agg")
 
 # ----------------------------
 # Paths & globals

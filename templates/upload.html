@@ -8,15 +8,19 @@
 </head>
 <body class="bg-light">
 <div class="container py-4">
-  <h1 class="mb-3">Upload Message</h1>
-  <p class="text-muted mb-4">
+  <h1 class="mb-2">Upload Message</h1>
+  <p class="text-muted mb-1">
     Submit a message to create an artifact. A SHA-256 hash is recorded to ensure forensic integrity.
+  </p>
+  <p class="text-muted small mb-4">
+    The example values correspond to the GlobalTech phishing case scenario described in Chapter&nbsp;10
+    (Alice reporting a suspicious email to the DFR-HCI system).
   </p>
 
   <form id="uploadForm" method="post" action="/ui/upload" class="card p-3 shadow-sm" novalidate>
     <div class="mb-3">
       <label class="form-label" for="message_id">Message ID</label>
-      <input id="message_id" name="message_id" class="form-control" placeholder="msg-001"
+      <input id="message_id" name="message_id" class="form-control" placeholder="case-022"
              required autofocus maxlength="64"
              value="{{ prefill.message_id if prefill else '' }}">
       <div class="form-text">Use a short unique ID (e.g., ticket ref or email UID).</div>
@@ -24,15 +28,16 @@
 
     <div class="mb-3">
       <label class="form-label" for="dept">Department</label>
-      <input id="dept" name="dept" class="form-control" placeholder="General" maxlength="64"
-             value="{{ prefill.dept if prefill else 'General' }}">
+      <input id="dept" name="dept" class="form-control" placeholder="IT" maxlength="64"
+             value="{{ prefill.dept if prefill else 'IT' }}">
     </div>
 
     <div class="mb-3">
       <label class="form-label" for="user">User (email)</label>
-      <input id="user" name="user" type="email" class="form-control" placeholder="analyst@org"
+      <input id="user" name="user" type="email" class="form-control"
+             placeholder="alice@globaltech.com"
              maxlength="120"
-             value="{{ prefill.user if prefill else 'unknown@org' }}">
+             value="{{ prefill.user if prefill else 'alice@globaltech.com' }}">
     </div>
 
     <div class="mb-3">
@@ -40,7 +45,10 @@
       <textarea id="text" name="text" rows="6" class="form-control" required
                 wrap="soft" spellcheck="false"
                 maxlength="20000">{{ prefill.text if prefill else '' }}</textarea>
-      <div class="form-text">Paste the full message body. Headers optional.</div>
+      <div class="form-text">
+        Paste the full message body (for example, the GlobalTech phishing email shown in Chapter&nbsp;10).
+        Headers optional.
+      </div>
     </div>
 
     <div class="d-flex gap-2 align-items-center">
