@@ -18,3 +18,12 @@ docs/evidence/
 
 # (Optional) ignore models if you don't want them in git
 # data/models/*.pkl
+# (Optional) ignore models if you don't want them in git
+# data/models/*.pkl
+
+# ---------------------------------------------------------
+# RAW DATASETS – DO NOT TRACK (Enron, OSINT, corpora etc.)
+# ---------------------------------------------------------
+thesis_dataset/data_raw/
+thesis_dataset/data_intermediate/
+thesis_dataset/data_processed/
