@@ -1,0 +1,6 @@
+,benign,fraud,identity_theft,impersonation,phishing
+benign,257,1,0,0,2
+fraud,22,127,3,9,9
+identity_theft,0,5,144,0,1
+impersonation,2,4,0,145,29
+phishing,5,2,0,17,226

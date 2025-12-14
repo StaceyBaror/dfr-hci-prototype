@@ -1,0 +1,2 @@
+model,feature_set,accuracy,precision_macro,recall_macro,f1_macro,roc_auc_micro,train_time_sec,infer_time_sec_total,infer_time_ms_per_sample
+LR,micro_lexical,0.8801980198019802,0.8864628091008653,0.870091101055807,0.8735978675444869,0.9782901186158219,3.173844337463379,0.01716780662536621,0.016997828341946745
