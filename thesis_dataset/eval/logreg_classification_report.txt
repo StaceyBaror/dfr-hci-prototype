@@ -1,0 +1,11 @@
+                precision    recall  f1-score   support
+
+        benign       0.89      0.97      0.93       260
+         fraud       0.91      0.68      0.78       170
+identity_theft       0.92      0.95      0.93       150
+ impersonation       0.83      0.79      0.81       180
+      phishing       0.82      0.90      0.86       250
+
+      accuracy                           0.87      1010
+     macro avg       0.88      0.86      0.86      1010
+  weighted avg       0.87      0.87      0.87      1010

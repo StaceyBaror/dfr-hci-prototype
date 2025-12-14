@@ -1,0 +1,359 @@
+{
+  "model": "logreg_tfidf",
+  "accuracy": 0.8693069306930693,
+  "macro_f1": 0.8627140075969189,
+  "roc_auc_micro": 0.97810337221841,
+  "brier_mean": 0.04818378167866344,
+  "brier_per_class": {
+    "benign": 0.037880884294624134,
+    "fraud": 0.059930074813331326,
+    "identity_theft": 0.020421575227614668,
+    "impersonation": 0.05800244638864986,
+    "phishing": 0.06468392766909721
+  },
+  "ece": 0.15602770434103222,
+  "per_class": {
+    "benign": {
+      "precision": 0.8936170212765957,
+      "recall": 0.9692307692307692,
+      "f1": 0.9298892988929889,
+      "support": 260.0
+    },
+    "fraud": {
+      "precision": 0.9133858267716536,
+      "recall": 0.6823529411764706,
+      "f1": 0.7811447811447811,
+      "support": 170.0
+    },
+    "identity_theft": {
+      "precision": 0.9166666666666666,
+      "recall": 0.9533333333333334,
+      "f1": 0.934640522875817,
+      "support": 150.0
+    },
+    "impersonation": {
+      "precision": 0.8304093567251462,
+      "recall": 0.7888888888888889,
+      "f1": 0.8091168091168092,
+      "support": 180.0
+    },
+    "phishing": {
+      "precision": 0.8211678832116789,
+      "recall": 0.9,
+      "f1": 0.8587786259541985,
+      "support": 250.0
+    }
+  },
+  "top_features": {
+    "benign": [
+      {
+        "term": "enron",
+        "weight": 4.131014009083169
+      },
+      {
+        "term": "arnold",
+        "weight": 2.4029187789441386
+      },
+      {
+        "term": "ur",
+        "weight": 1.8969169449763699
+      },
+      {
+        "term": "john",
+        "weight": 1.8547599737332667
+      },
+      {
+        "term": "enron com",
+        "weight": 1.8447852100813296
+      },
+      {
+        "term": "2001",
+        "weight": 1.5627709430774863
+      },
+      {
+        "term": "lt",
+        "weight": 1.4110726799403253
+      },
+      {
+        "term": "jarnold",
+        "weight": 1.3789696145111658
+      },
+      {
+        "term": "love",
+        "weight": 1.333640416501607
+      },
+      {
+        "term": "gt",
+        "weight": 1.3234884872938157
+      },
+      {
+        "term": "john arnold",
+        "weight": 1.2239397331002937
+      },
+      {
+        "term": "lt gt",
+        "weight": 1.1805924361444324
+      },
+      {
+        "term": "lor",
+        "weight": 1.1739147234630436
+      },
+      {
+        "term": "up",
+        "weight": 1.1460989121579297
+      },
+      {
+        "term": "you",
+        "weight": 1.1176956435228365
+      }
+    ],
+    "fraud": [
+      {
+        "term": "xxxx",
+        "weight": 3.186019833380006
+      },
+      {
+        "term": "my",
+        "weight": 2.1025455129914596
+      },
+      {
+        "term": "2e",
+        "weight": 1.7906197130303005
+      },
+      {
+        "term": "credit",
+        "weight": 1.5778393893378022
+      },
+      {
+        "term": "dispute",
+        "weight": 1.4035041965598405
+      },
+      {
+        "term": "my credit",
+        "weight": 1.3262151228705705
+      },
+      {
+        "term": "they",
+        "weight": 1.1565463038224018
+      },
+      {
+        "term": "was",
+        "weight": 1.1531310569880455
+      },
+      {
+        "term": "disputed",
+        "weight": 1.1423023441113287
+      },
+      {
+        "term": "20",
+        "weight": 1.1262008065699254
+      },
+      {
+        "term": "xx",
+        "weight": 1.0737807966529695
+      },
+      {
+        "term": "credit report",
+        "weight": 1.0603259683640196
+      },
+      {
+        "term": "reply",
+        "weight": 1.059220181216115
+      },
+      {
+        "term": "inaccurate",
+        "weight": 1.0373100396025325
+      },
+      {
+        "term": "2c",
+        "weight": 0.973067781577946
+      }
+    ],
+    "identity_theft": [
+      {
+        "term": "identity",
+        "weight": 4.908426878541399
+      },
+      {
+        "term": "theft",
+        "weight": 4.900025120091201
+      },
+      {
+        "term": "identity theft",
+        "weight": 4.543332915731546
+      },
+      {
+        "term": "xxxx",
+        "weight": 3.65017379836977
+      },
+      {
+        "term": "xxxx xxxx",
+        "weight": 2.9317861671281253
+      },
+      {
+        "term": "credit",
+        "weight": 2.546705701522931
+      },
+      {
+        "term": "of identity",
+        "weight": 2.4002043417675005
+      },
+      {
+        "term": "report",
+        "weight": 2.1056663226869023
+      },
+      {
+        "term": "my",
+        "weight": 2.090170211340833
+      },
+      {
+        "term": "victim",
+        "weight": 1.8109221502222417
+      },
+      {
+        "term": "victim of",
+        "weight": 1.7144650709840024
+      },
+      {
+        "term": "accounts",
+        "weight": 1.4793728712479348
+      },
+      {
+        "term": "fraudulent",
+        "weight": 1.4453958712391213
+      },
+      {
+        "term": "consumer",
+        "weight": 1.429459308349301
+      },
+      {
+        "term": "information",
+        "weight": 1.3990327927576747
+      }
+    ],
+    "impersonation": [
+      {
+        "term": "bank",
+        "weight": 4.1469902396759295
+      },
+      {
+        "term": "transfer",
+        "weight": 2.9371074783726137
+      },
+      {
+        "term": "will",
+        "weight": 1.9070548087399564
+      },
+      {
+        "term": "money",
+        "weight": 1.8874219340977114
+      },
+      {
+        "term": "content",
+        "weight": 1.8458119021671906
+      },
+      {
+        "term": "payment",
+        "weight": 1.7831038874928697
+      },
+      {
+        "term": "2e",
+        "weight": 1.5900313284050809
+      },
+      {
+        "term": "br",
+        "weight": 1.5311032327239855
+      },
+      {
+        "term": "000",
+        "weight": 1.4958413272118747
+      },
+      {
+        "term": "foreign",
+        "weight": 1.417671926979672
+      },
+      {
+        "term": "the",
+        "weight": 1.415934591159701
+      },
+      {
+        "term": "account",
+        "weight": 1.3890046388152595
+      },
+      {
+        "term": "of",
+        "weight": 1.3497208699754855
+      },
+      {
+        "term": "bill",
+        "weight": 1.3058197583070759
+      },
+      {
+        "term": "sieve",
+        "weight": 1.2321163917730333
+      }
+    ],
+    "phishing": [
+      {
+        "term": "http",
+        "weight": 3.0289294866770975
+      },
+      {
+        "term": "price",
+        "weight": 1.9487099047628773
+      },
+      {
+        "term": "the",
+        "weight": 1.762582478744134
+      },
+      {
+        "term": "org",
+        "weight": 1.725350730371792
+      },
+      {
+        "term": "wrote",
+        "weight": 1.7235752695689683
+      },
+      {
+        "term": "your",
+        "weight": 1.6669355298247877
+      },
+      {
+        "term": "2007",
+        "weight": 1.6631263752633632
+      },
+      {
+        "term": "low",
+        "weight": 1.468447707519491
+      },
+      {
+        "term": "perl",
+        "weight": 1.3376719616695945
+      },
+      {
+        "term": "here",
+        "weight": 1.2398221930913347
+      },
+      {
+        "term": "quality",
+        "weight": 1.231812853542706
+      },
+      {
+        "term": "alert",
+        "weight": 1.2197059353749835
+      },
+      {
+        "term": "click here",
+        "weight": 1.2142471443692593
+      },
+      {
+        "term": "online",
+        "weight": 1.1492644795178364
+      },
+      {
+        "term": "www",
+        "weight": 1.1090330349742716
+      }
+    ]
+  }
+}

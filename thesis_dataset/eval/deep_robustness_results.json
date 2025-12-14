@@ -1,0 +1,26 @@
+{
+  "cnn": {
+    "macro_f1_orig": 0.9054201617434409,
+    "macro_f1_pert": 0.8738437459233317,
+    "delta_macro_f1": -0.03157641582010917,
+    "auc_micro_orig": 0.9910021076365062,
+    "auc_micro_pert": 0.9831764042740907,
+    "delta_auc_micro": -0.007825703362415504
+  },
+  "bilstm_attention": {
+    "macro_f1_orig": 0.8735120191903221,
+    "macro_f1_pert": 0.7164157496108194,
+    "delta_macro_f1": -0.15709626957950262,
+    "auc_micro_orig": 0.9834501519458876,
+    "auc_micro_pert": 0.9412398294284874,
+    "delta_auc_micro": -0.0422103225174002
+  },
+  "ensemble": {
+    "macro_f1_orig": 0.8977514957773567,
+    "macro_f1_pert": 0.8197261630247477,
+    "delta_macro_f1": -0.07802533275260903,
+    "auc_micro_orig": 0.9907538476619939,
+    "auc_micro_pert": 0.9739219194196648,
+    "delta_auc_micro": -0.016831928242329153
+  }
+}

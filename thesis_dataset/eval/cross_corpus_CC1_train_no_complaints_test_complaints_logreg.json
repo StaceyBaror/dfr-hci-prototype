@@ -1,0 +1,48 @@
+{
+  "experiment": "CC1_train_no_complaints_test_complaints",
+  "model": "logreg_tfidf",
+  "accuracy": 0.0,
+  "macro_f1": 0.0,
+  "roc_auc_micro": 0.1267249203251425,
+  "train_time_sec": 1.2146391868591309,
+  "infer_time_sec": 0.0016248226165771484,
+  "per_class": {
+    "benign": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0.0
+    },
+    "fraud": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 582.0
+    },
+    "identity_theft": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 747.0
+    },
+    "impersonation": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0.0
+    },
+    "phishing": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0.0
+    }
+  },
+  "classes": [
+    "benign",
+    "fraud",
+    "identity_theft",
+    "impersonation",
+    "phishing"
+  ]
+}

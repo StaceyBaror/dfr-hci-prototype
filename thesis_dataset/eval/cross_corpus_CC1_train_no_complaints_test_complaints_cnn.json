@@ -1,0 +1,48 @@
+{
+  "experiment": "CC1_train_no_complaints_test_complaints",
+  "model": "cnn",
+  "accuracy": 0.0526711813393529,
+  "macro_f1": 0.0392156862745098,
+  "roc_auc_micro": 0.2713725080552427,
+  "train_time_sec": 4.126706838607788,
+  "infer_time_sec": 0.12282609939575195,
+  "per_class": {
+    "benign": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0.0
+    },
+    "fraud": {
+      "precision": 0.5303030303030303,
+      "recall": 0.12027491408934708,
+      "f1": 0.19607843137254902,
+      "support": 582.0
+    },
+    "identity_theft": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 747.0
+    },
+    "impersonation": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0.0
+    },
+    "phishing": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0.0
+    }
+  },
+  "classes": [
+    "benign",
+    "fraud",
+    "identity_theft",
+    "impersonation",
+    "phishing"
+  ]
+}
