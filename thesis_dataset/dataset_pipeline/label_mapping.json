@@ -1,0 +1,8 @@
+{
+  "ham": "Benign",
+  "spam": "Phishing",
+  "phishing": "Phishing",
+  "impersonation": "Impersonation",
+  "identity_theft": "Identity theft",
+  "fraud": "Fraud"
+}
