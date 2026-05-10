@@ -44,8 +44,7 @@ construction pipeline only. In accordance with journal data policies:
 ## Dataset Pipeline
 
 The supervised corpus of 5,050 messages used in the paper can be
-fully regenerated from public sources. Run in this order from the
-repository root:
+fully regenerated from public sources. Run in this order:
 
     python thesis_dataset/dataset_pipeline/download_datasets.py
     python thesis_dataset/dataset_pipeline/preprocess.py
